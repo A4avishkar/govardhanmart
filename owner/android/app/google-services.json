@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "230816891869",
+    "project_id": "govardhanmartdb",
+    "storage_bucket": "govardhanmartdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230816891869:android:9320c8063cdbe4b151ac34",
+        "android_client_info": {
+          "package_name": "com.owneravi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "230816891869-s1j5rukmmpfgtmbdf4d1m9vk4nv4smes.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.owneravi",
+            "certificate_hash": "0266a365bdc5b6d400758d7cc5062f7170db98c1"
+          }
+        },
+        {
+          "client_id": "230816891869-26srkvi528sejbk9ep3fksa89m7659lv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOBfyBvBcfVfU2kfe88g8phjHVcNVvLbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "230816891869-26srkvi528sejbk9ep3fksa89m7659lv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
